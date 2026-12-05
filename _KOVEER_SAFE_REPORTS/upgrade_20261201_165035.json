@@ -1,0 +1,15 @@
+{
+  "status": "dry_run_blocked",
+  "time": "2026-12-01T16:50:35.475769+02:00",
+  "root": "/data/data/com.termux/files/home/CurvaIsBackV2",
+  "details": {},
+  "errors": [
+    "'utf-8' codec can't decode byte 0xff in position 0: invalid start byte"
+  ],
+  "backup": null,
+  "warnings": [
+    "Public session.har must be revoked and purged from Git history separately.",
+    "Compile/test MQ4 in MetaEditor/MT4.",
+    "Verify broker time offset; this tool does not guess it."
+  ]
+}
